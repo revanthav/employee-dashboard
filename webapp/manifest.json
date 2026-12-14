@@ -1,0 +1,116 @@
+{
+  "_version": "1.90.0",
+  "sap.app": {
+    "id": "com.demo.employeedashboard",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.34.0",
+      "toolsId": "52c2b18d-3e6e-46ec-918e-888fe5148cdf"
+    },
+    "crossNavigation": {
+      "inbounds": {
+        "EmployeeDashboard-display": {
+          "semanticObject": "EmployeeDashboard",
+          "action": "display",
+          "title": "{{EmployeeDashboard-display.flpTitle}}",
+          "subTitle": "{{EmployeeDashboard-display.flpSubtitle}}",
+          "signature": {
+            "parameters": {},
+            "additionalParameters": "allowed"
+          }
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.154.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.demo.employeedashboard.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "com.demo.employeedashboard.view",
+        "async": true,
+        "viewPath": "com.demo.employeedashboard.view"
+      },
+      "routes": [
+        {
+          "name": "RouteEmployees",
+          "pattern": ":?query:",
+          "target": [
+            "TargetEmployees"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetEmployees": {
+          "id": "Employees",
+          "name": "Employees"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "com.demo.employeedashboard.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  },
+  "sap.cloud": {
+    "public": true,
+    "service": "comdemoemployeedashboard"
+  }
+}
