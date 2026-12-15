@@ -9,7 +9,12 @@
     },
     "title": "{{appTitle}}",
     "description": "{{appDescription}}",
-    "resources": "resources.json",
+    "resources": "resources.json",    "dataSources": {
+      "employeesData": {
+        "uri": "model/employees.json",
+        "type": "JSON"
+      }
+    },
     "sourceTemplate": {
       "id": "@sap/generator-fiori:basic",
       "version": "1.34.0",
@@ -59,7 +64,10 @@
       "compact": true,
       "cozy": true
     },
-    "models": {
+    "models": {      "employees": {
+      "type": "sap.ui.model.json.JSONModel",
+      "dataSource": "employeesData"
+    },
       "i18n": {
         "type": "sap.ui.model.resource.ResourceModel",
         "settings": {
