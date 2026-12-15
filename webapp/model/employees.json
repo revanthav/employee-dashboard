@@ -1,1 +1,88 @@
-{}
+{
+    "Employees": [
+      {
+        "employeeId": "E001",
+        "name": "John Doe",
+        "department": "IT",
+        "designation": "Software Engineer",
+        "location": "Dallas"
+      },
+      {
+        "employeeId": "E002",
+        "name": "Jane Smith",
+        "department": "HR",
+        "designation": "HR Manager",
+        "location": "Chicago"
+      },
+      {
+        "employeeId": "E003",
+        "name": "Robert Brown",
+        "department": "Finance",
+        "designation": "Financial Analyst",
+        "location": "New York"
+      },
+      {
+        "employeeId": "E004",
+        "name": "Emily Davis",
+        "department": "Sales",
+        "designation": "Sales Executive",
+        "location": "Austin"
+      },
+      {
+        "employeeId": "E005",
+        "name": "Michael Johnson",
+        "department": "Operations",
+        "designation": "Operations Manager",
+        "location": "Dallas"
+      },
+      {
+        "employeeId": "E006",
+        "name": "Sarah Wilson",
+        "department": "IT",
+        "designation": "System Administrator",
+        "location": "Chicago"
+      },
+      {
+        "employeeId": "E007",
+        "name": "David Martinez",
+        "department": "HR",
+        "designation": "Recruiter",
+        "location": "New York"
+      },
+      {
+        "employeeId": "E008",
+        "name": "Laura Garcia",
+        "department": "Finance",
+        "designation": "Accountant",
+        "location": "Austin"
+      },
+      {
+        "employeeId": "E009",
+        "name": "James Anderson",
+        "department": "Sales",
+        "designation": "Sales Manager",
+        "location": "Dallas"
+      },
+      {
+        "employeeId": "E010",
+        "name": "Patricia Thomas",
+        "department": "Operations",
+        "designation": "Logistics Coordinator",
+        "location": "Chicago"
+      },
+      {
+        "employeeId": "E011",
+        "name": "Christopher Lee",
+        "department": "IT",
+        "designation": "DevOps Engineer",
+        "location": "New York"
+      },
+      {
+        "employeeId": "E012",
+        "name": "Jessica White",
+        "department": "HR",
+        "designation": "Training Specialist",
+        "location": "Austin"
+      }
+    ]
+  }
